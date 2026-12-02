@@ -38,13 +38,13 @@
   /* ---------- UI ---------- */
   var css = document.createElement("style");
   css.textContent =
-    "#vb{position:fixed;z-index:99999;left:10px;bottom:120px;display:none;direction:rtl;font-family:inherit;touch-action:none;user-select:none;-webkit-user-select:none}" +
-    "#vb .row{display:flex;gap:6px;align-items:center;background:rgba(10,24,64,.88);border:1px solid rgba(255,200,90,.55);border-radius:30px;padding:5px;box-shadow:0 4px 14px rgba(0,0,0,.4)}" +
+    "#vb{position:fixed;z-index:99999;left:6px;top:52%;display:none;direction:rtl;font-family:inherit;touch-action:none;user-select:none;-webkit-user-select:none}" +
+    "#vb .row{display:flex;gap:6px;align-items:center;background:rgba(10,24,64,.82);border:1px solid rgba(255,200,90,.55);border-radius:30px;padding:5px;box-shadow:0 4px 14px rgba(0,0,0,.4)}" +
     "#vb button{border:0;border-radius:50%;width:44px;height:44px;font-size:20px;line-height:1;cursor:pointer;background:#f5b335;color:#3a2200;display:flex;align-items:center;justify-content:center}" +
     "#vb button.off{background:#55607f;color:#dfe5f5}#vb button.live{background:#2fbf71;color:#04210f}#vb button.end{background:#d64545;color:#fff}" +
     "#vb .st{color:#ffe7a8;font-size:12px;padding:0 6px;max-width:150px;line-height:1.2}" +
     "#vb .grip{width:14px;height:34px;border-radius:7px;background:repeating-linear-gradient(#ffcf6a 0 3px,transparent 3px 6px);opacity:.7;cursor:grab}" +
-    "#vv{position:fixed;z-index:99998;left:10px;bottom:178px;display:none;gap:6px;direction:ltr}" +
+    "#vv{position:fixed;z-index:99998;left:6px;top:calc(52% - 136px);display:none;gap:6px;direction:ltr}" +
     "#vv video{width:96px;height:128px;object-fit:cover;border-radius:14px;border:2px solid rgba(255,200,90,.7);background:#0a1840;box-shadow:0 4px 14px rgba(0,0,0,.4)}" +
     "#vt{position:fixed;z-index:100000;left:50%;top:14px;transform:translateX(-50%);background:rgba(20,20,30,.94);color:#fff;border-radius:14px;padding:10px 14px;font-size:14px;max-width:88vw;display:none;direction:rtl;text-align:center}";
   document.head.appendChild(css);
