@@ -152,6 +152,7 @@
   }
   async function offerTo(id) {
     var p = peer(id); var pc = p.pc;
+    if (!pc.getTransceivers().some(function (t) { return t.receiver.track && t.receiver.track.kind === "video"; })) pc.addTransceiver("video", { direction: "recvonly" });
     var o = await pc.createOffer(); await pc.setLocalDescription(o);
     send({ t: "offer", to: id, d: pc.localDescription });
   }
